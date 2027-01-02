@@ -1,13 +1,13 @@
 {
-  "run_started": "2027-01-01T03:31:06.807Z",
-  "run_finished": "2027-01-01T03:31:07.206Z",
+  "run_started": "2027-01-02T03:31:08.119Z",
+  "run_finished": "2027-01-02T03:31:08.578Z",
   "overall": "failed",
   "steps": {
     "1__fetch_apify_data": {
       "status": "failed",
-      "startedAt": "2027-01-01T03:31:06.820Z",
+      "startedAt": "2027-01-02T03:31:08.138Z",
       "error": "Command failed: node scripts/fetch_data.js",
-      "finishedAt": "2027-01-01T03:31:07.205Z"
+      "finishedAt": "2027-01-02T03:31:08.577Z"
     }
   }
 }
